@@ -4,6 +4,13 @@ A desktop application for three-class sentiment analysis of financial news text.
 
 ---
 
+## Contributions - Riya Arora
+
+- Developed the data preprocessing and cleaning pipeline for financial news data consiting of more tan 4800 data lines.
+- Performed feature engineering and dataset preparation for sentiment classification.
+- Conducted machine learning model selection, evaluation, and performance comparison for 2 models(SVM and logistic regression).
+- Assisted in integrating and testing the end-to-end sentiment analysis workflow.
+
 ## Architecture Overview
 
 ```
